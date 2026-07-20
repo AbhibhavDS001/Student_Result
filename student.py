@@ -33,7 +33,7 @@ with st.sidebar :
 
     ) 
 
-df = pd.read_csv('D:\streamleet\data\student_data.csv')
+df = pd.read_csv('student_data.csv')
 
 if selected == "Raw Data" :
     st.subheader("Raw data📊")
